@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   LYRICA design tokens
+   One source of truth for color, type and motion.
+--------------------------------------------------------------------------- */
+@theme {
+  /* Surfaces */
+  --color-ink: #080808;
+  --color-ink-soft: #111111;
+  --color-surface: #181818;
+  --color-raised: #202020;
+
+  /* Text */
+  --color-paper: #f5f2ed;
+  --color-stone: #a6a29c;
+  --color-ash: #686868;
+
+  /* Lines and accent */
+  --color-line: #292929;
+  --color-gold: #d6c7a5;
+
+  /* Muted error tone, kept inside the palette family */
+  --color-clay: #d49c93;
+
+  /* Type */
+  --font-serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Motion */
+  --animate-drift-slow: drift-a 28s ease-in-out infinite alternate;
+  --animate-drift-slower: drift-b 38s ease-in-out infinite alternate;
+}
+
+@keyframes drift-a {
+  from {
+    transform: translate3d(-4%, -2%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4%, 3%, 0) scale(1.08);
+  }
+}
+
+@keyframes drift-b {
+  from {
+    transform: translate3d(3%, 2%, 0) scale(1.05);
+  }
+  to {
+    transform: translate3d(-3%, -3%, 0) scale(1);
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html,
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(214, 199, 165, 0.28);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-gold);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  input::placeholder {
+    color: var(--color-ash);
+    opacity: 1;
+  }
+}
+
+/* Thin film grain, drawn from an inline SVG texture. */
+.grain-layer {
+  background-image: url("../assets/grain.svg");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+  opacity: 0.055;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
