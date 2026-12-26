@@ -20,9 +20,9 @@ type PlaylistErrorStateProps = {
 
 export function PlaylistErrorState({ reason, message, onRetry }: PlaylistErrorStateProps) {
   const primaryClass =
-    'inline-flex items-center justify-center gap-2.5 rounded-full bg-gold px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-ink transition-[background-color,transform] duration-300 hover:bg-[#e2d5b8] active:scale-[0.985]'
+    'liquid-glass-gold inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-paper transition-transform duration-300 active:scale-[0.985]'
   const secondaryClass =
-    'inline-flex items-center justify-center gap-2.5 rounded-full border border-line px-5 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper'
+    'liquid-glass inline-flex items-center justify-center gap-2.5 rounded-full px-5 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-stone transition-colors duration-300 hover:text-paper'
 
   return (
     <div className="mx-auto flex max-w-lg flex-col items-center py-10 text-center sm:py-16">

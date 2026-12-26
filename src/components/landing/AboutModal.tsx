@@ -62,7 +62,7 @@ export function AboutModal({ open, onClose }: AboutModalProps) {
               type="button"
               onClick={onClose}
               aria-label="Close about dialog"
-              className="absolute right-5 top-5 inline-flex size-9 items-center justify-center rounded-full border border-line text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper"
+              className="liquid-glass absolute right-5 top-5 inline-flex size-9 items-center justify-center rounded-full text-stone transition-colors duration-300 hover:text-paper"
             >
               <X aria-hidden="true" className="size-4" />
             </button>
@@ -95,7 +95,7 @@ export function AboutModal({ open, onClose }: AboutModalProps) {
             <button
               type="button"
               onClick={onClose}
-              className="mt-8 inline-flex items-center gap-2 font-sans text-[12px] font-semibold uppercase tracking-[0.22em] text-gold transition-opacity duration-300 hover:opacity-75"
+              className="liquid-glass mt-8 inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-sans text-[12px] font-semibold uppercase tracking-[0.22em] text-gold transition-colors duration-300 hover:text-paper"
             >
               Return
               <span aria-hidden="true">→</span>

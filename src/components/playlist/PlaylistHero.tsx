@@ -76,7 +76,7 @@ export function PlaylistHero({ playlist, immersiveTo }: PlaylistHeroProps) {
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <Link
             to={immersiveTo}
-            className="group inline-flex items-center gap-2.5 rounded-full bg-gold px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-ink transition-[background-color,transform] duration-300 hover:bg-[#e2d5b8] active:scale-[0.985]"
+            className="liquid-glass-gold group inline-flex items-center gap-2.5 rounded-full px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-paper transition-transform duration-300 active:scale-[0.985]"
           >
             <Maximize2 aria-hidden="true" className="size-4" />
             Enter Immersive Mode
@@ -87,7 +87,7 @@ export function PlaylistHero({ playlist, immersiveTo }: PlaylistHeroProps) {
               href={spotifyUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full border border-line px-5 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper"
+              className="liquid-glass group inline-flex items-center gap-2 rounded-full px-5 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-stone transition-colors duration-300 hover:text-paper"
             >
               Open in Spotify
               <ArrowUpRight

@@ -34,7 +34,7 @@ function InvalidPlayerRoute() {
         </p>
         <Link
           to="/"
-          className="mt-8 inline-flex items-center gap-2.5 rounded-full bg-gold px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:bg-[#e2d5b8]"
+          className="liquid-glass-gold mt-8 inline-flex items-center gap-2.5 rounded-full px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-paper transition-transform duration-300 active:scale-[0.985]"
         >
           Back to home
         </Link>

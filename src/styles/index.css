@@ -93,6 +93,157 @@
   }
 }
 
+/* ---------------------------------------------------------------------------
+   Liquid glass
+   A shared glass surface for clickable controls. The neutral glass follows
+   the ink/paper family; the gold glass follows the primary accent.
+--------------------------------------------------------------------------- */
+@layer components {
+  .liquid-glass {
+    --glass-tint: 245 242 237;
+    --glass-accent: 214 199 165;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    cursor: pointer;
+    color: var(--color-paper);
+    background: linear-gradient(
+      180deg,
+      rgb(var(--glass-tint) / 0.16) 0%,
+      rgb(var(--glass-tint) / 0.06) 45%,
+      rgb(8 8 8 / 0.38) 100%
+    );
+    border: 1px solid rgb(var(--glass-tint) / 0.18);
+    box-shadow:
+      inset 0 1px 0 0 rgb(255 255 255 / 0.26),
+      inset 0 -1px 1px 0 rgb(0 0 0 / 0.45),
+      inset 0 0 22px 0 rgb(var(--glass-accent) / 0.08),
+      0 12px 32px -14px rgb(0 0 0 / 0.75);
+    -webkit-backdrop-filter: blur(16px) saturate(170%);
+    backdrop-filter: blur(16px) saturate(170%);
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .liquid-glass::before,
+  .liquid-glass::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+
+  /* Soft top sheen, like light hitting the curved face. */
+  .liquid-glass::before {
+    background: radial-gradient(
+      120% 90% at 18% 0%,
+      rgb(255 255 255 / 0.34) 0%,
+      rgb(255 255 255 / 0.08) 34%,
+      transparent 62%
+    );
+    opacity: 0.85;
+  }
+
+  /* Diagonal refraction streak and a warm bottom bounce. */
+  .liquid-glass::after {
+    background:
+      linear-gradient(
+        115deg,
+        transparent 32%,
+        rgb(var(--glass-accent) / 0.16) 46%,
+        rgb(255 255 255 / 0.1) 51%,
+        transparent 64%
+      ),
+      linear-gradient(0deg, rgb(var(--glass-accent) / 0.12) 0%, transparent 38%);
+    opacity: 0.55;
+  }
+
+  .liquid-glass:hover {
+    border-color: rgb(var(--glass-accent) / 0.55);
+    box-shadow:
+      inset 0 1px 0 0 rgb(255 255 255 / 0.34),
+      inset 0 -1px 1px 0 rgb(0 0 0 / 0.4),
+      inset 0 0 26px 0 rgb(var(--glass-accent) / 0.14),
+      0 14px 36px -12px rgb(0 0 0 / 0.75),
+      0 0 24px -8px rgb(var(--glass-accent) / 0.35);
+  }
+
+  .liquid-glass:hover::after {
+    opacity: 0.9;
+  }
+
+  .liquid-glass:active {
+    transform: scale(0.98);
+  }
+
+  .liquid-glass:disabled {
+    cursor: not-allowed;
+  }
+
+  .liquid-glass-gold {
+    --glass-tint: 245 236 214;
+    --glass-accent: 214 199 165;
+    color: var(--color-paper);
+    background: linear-gradient(
+      180deg,
+      rgb(245 236 214 / 0.42) 0%,
+      rgb(214 199 165 / 0.24) 46%,
+      rgb(120 104 74 / 0.32) 100%
+    );
+    border-color: rgb(245 236 214 / 0.5);
+    box-shadow:
+      inset 0 1px 0 0 rgb(255 250 235 / 0.55),
+      inset 0 -1px 1px 0 rgb(0 0 0 / 0.35),
+      inset 0 0 26px 0 rgb(214 199 165 / 0.28),
+      0 14px 36px -14px rgb(0 0 0 / 0.8),
+      0 0 30px -10px rgb(214 199 165 / 0.45);
+  }
+
+  .liquid-glass-gold::before {
+    background: radial-gradient(
+      120% 90% at 18% 0%,
+      rgb(255 250 235 / 0.5) 0%,
+      rgb(255 250 235 / 0.12) 34%,
+      transparent 62%
+    );
+  }
+
+  .liquid-glass-gold::after {
+    background:
+      linear-gradient(
+        115deg,
+        transparent 32%,
+        rgb(255 250 235 / 0.22) 46%,
+        rgb(255 250 235 / 0.14) 51%,
+        transparent 64%
+      ),
+      linear-gradient(0deg, rgb(214 199 165 / 0.22) 0%, transparent 40%);
+  }
+
+  .liquid-glass-gold:hover {
+    border-color: rgb(250 240 215 / 0.78);
+    background: linear-gradient(
+      180deg,
+      rgb(245 236 214 / 0.52) 0%,
+      rgb(214 199 165 / 0.3) 46%,
+      rgb(120 104 74 / 0.36) 100%
+    );
+    box-shadow:
+      inset 0 1px 0 0 rgb(255 250 235 / 0.65),
+      inset 0 -1px 1px 0 rgb(0 0 0 / 0.32),
+      inset 0 0 30px 0 rgb(214 199 165 / 0.36),
+      0 16px 40px -14px rgb(0 0 0 / 0.8),
+      0 0 36px -8px rgb(214 199 165 / 0.6);
+  }
+}
+
 /* Thin film grain, drawn from an inline SVG texture. */
 .grain-layer {
   background-image: url("../assets/grain.svg");
@@ -109,5 +260,9 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .liquid-glass:active {
+    transform: none;
   }
 }

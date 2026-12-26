@@ -12,7 +12,7 @@ type PlayerHeaderProps = {
 }
 
 const ICON_BUTTON =
-  'inline-flex size-10 items-center justify-center rounded-full border border-paper/15 bg-ink/35 text-stone backdrop-blur-md transition-colors duration-300 hover:border-gold/50 hover:text-paper'
+  'liquid-glass inline-flex size-10 items-center justify-center rounded-full text-stone transition-colors duration-300 hover:text-paper'
 
 export function PlayerHeader({
   playlistId,

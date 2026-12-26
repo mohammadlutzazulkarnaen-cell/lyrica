@@ -91,10 +91,8 @@ export function PlaylistTrackList({
                 onClick={() => onSelectTrack(track.id)}
                 aria-pressed={isSelected}
                 aria-label={`Play ${track.title} in the Spotify player`}
-                className={`inline-flex size-9 items-center justify-center rounded-full border transition-colors duration-300 ${
-                  isSelected
-                    ? 'border-gold/60 bg-gold/10 text-gold'
-                    : 'border-line text-stone hover:border-gold/50 hover:text-paper'
+                className={`liquid-glass inline-flex size-9 items-center justify-center rounded-full transition-colors duration-300 ${
+                  isSelected ? 'liquid-glass-gold text-paper' : 'text-stone hover:text-paper'
                 }`}
               >
                 <Play aria-hidden="true" className="size-3.5 translate-x-px fill-current" />
@@ -106,7 +104,7 @@ export function PlaylistTrackList({
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Open ${track.title} in Spotify`}
-                  className="inline-flex size-9 items-center justify-center rounded-full border border-transparent text-ash transition-colors duration-300 hover:border-line hover:text-paper"
+                  className="liquid-glass inline-flex size-9 items-center justify-center rounded-full text-ash transition-colors duration-300 hover:text-paper"
                 >
                   <ArrowUpRight aria-hidden="true" className="size-4" />
                 </a>

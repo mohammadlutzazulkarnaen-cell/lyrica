@@ -17,7 +17,7 @@ type PlayerControlsProps = {
 }
 
 const ICON_BUTTON =
-  'inline-flex size-9 items-center justify-center rounded-full border border-paper/15 text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper'
+  'liquid-glass inline-flex size-9 items-center justify-center rounded-full text-stone transition-colors duration-300 hover:text-paper'
 
 export function PlayerControls({
   embedKind,
@@ -76,7 +76,7 @@ export function PlayerControls({
                 href={openInSpotifyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-1.5 rounded-full border border-paper/15 px-4 py-2.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper"
+                className="liquid-glass group inline-flex items-center gap-1.5 rounded-full px-4 py-2.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-stone transition-colors duration-300 hover:text-paper"
               >
                 Open in Spotify
                 <ArrowUpRight

@@ -12,7 +12,7 @@ type LyricsStageProps = {
 }
 
 const PRIMARY_BUTTON =
-  'mt-7 inline-flex items-center rounded-full border border-paper/15 px-5 py-2.5 font-sans text-[10px] font-semibold uppercase tracking-[0.18em] text-stone transition-colors duration-300 hover:border-gold/50 hover:text-paper'
+  'liquid-glass mt-7 inline-flex items-center rounded-full px-5 py-2.5 font-sans text-[10px] font-semibold uppercase tracking-[0.18em] text-stone transition-colors duration-300 hover:text-paper'
 
 export function LyricsStage({
   state,

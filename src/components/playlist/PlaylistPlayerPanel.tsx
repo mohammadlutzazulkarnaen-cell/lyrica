@@ -37,7 +37,7 @@ export function PlaylistPlayerPanel({
             <button
               type="button"
               onClick={onClearTrack}
-              className="font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-stone underline-offset-4 transition-colors duration-300 hover:text-paper hover:underline"
+              className="liquid-glass rounded-full px-4 py-1.5 font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-stone transition-colors duration-300 hover:text-paper"
             >
               Full playlist
             </button>

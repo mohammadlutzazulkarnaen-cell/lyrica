@@ -56,13 +56,9 @@ function PlaylistView({ playlistId }: { playlistId: string | undefined }) {
             <nav aria-label="Playlist">
               <Link
                 to="/"
-                className="group relative inline-flex items-center py-2 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-stone transition-colors duration-300 hover:text-paper"
+                className="liquid-glass inline-flex items-center rounded-full px-5 py-2.5 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-stone transition-colors duration-300 hover:text-paper"
               >
                 Change playlist
-                <span
-                  aria-hidden="true"
-                  className="absolute bottom-0.5 left-0 h-px w-0 bg-gold transition-[width] duration-500 ease-out group-hover:w-full"
-                />
               </Link>
             </nav>
           </div>

@@ -65,7 +65,7 @@ export function PlaylistForm() {
         <button
           type="submit"
           disabled={isLoading}
-          className="group/btn inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-gold px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-ink transition-[background-color,opacity,transform] duration-300 hover:bg-[#e2d5b8] active:scale-[0.985] disabled:cursor-wait disabled:opacity-80 sm:py-3"
+          className="liquid-glass-gold group/btn inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full px-6 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-paper transition-[transform,opacity] duration-300 active:scale-[0.985] disabled:cursor-wait disabled:opacity-80 sm:py-3"
         >
           {isLoading ? (
             <>
